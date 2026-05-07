@@ -1,0 +1,19 @@
+{
+  "name": "sharepoint-calendar-export",
+  "label": "SharePoint Calendar Export",
+  "version": "1.0.0",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "scripts": {
+    "preinstall": "bun ../_shared-build/src/preinstall.ts",
+    "dev": "bun ../node_modules/shared-build/src/widget-runner.ts dev",
+    "build": "bun ../node_modules/shared-build/src/widget-runner.ts build",
+    "lint": "bun ../node_modules/shared-build/src/widget-runner.ts lint",
+    "test": "bun ../node_modules/shared-build/src/widget-runner.ts test",
+    "check:schema": "bun ../node_modules/shared-build/src/widget-runner.ts check:schema",
+    "verify:minification": "bun ../node_modules/shared-build/src/widget-runner.ts verify:minification",
+    "coverage": "bun ../node_modules/shared-build/src/widget-runner.ts coverage",
+    "coverage:check": "bun ../node_modules/shared-build/src/widget-runner.ts coverage:check"
+  }
+}
